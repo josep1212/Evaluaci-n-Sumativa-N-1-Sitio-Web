@@ -1,0 +1,35 @@
+body {
+    background-color: #586ca8;
+}
+  
+.tabla {
+    border-collapse: collapse;
+    background-color: #dee2e6;
+    text-align: center;
+    margin-top: 50px;
+}
+  
+.tabla th,
+.tabla td {
+    border: 2px solid black;
+    padding: 10px;
+}
+  
+.tabla th {
+    font-weight: bold;
+}
+  
+.imagen {
+    height: 80px;
+}
+  
+.imagen img {
+    height: 80px;
+    width: 80px;
+}
+  
+.footer {
+    font-weight: bold;
+}
+
+
